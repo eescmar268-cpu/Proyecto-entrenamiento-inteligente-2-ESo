@@ -1,0 +1,1105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260511184500FSEQNB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260511184500JL6EYF</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>“Entreno inteligente: aprendemos a controlar nuestro esfuerzo”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Educación Física 2º ESO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Elena Escobar Marín</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778517726338</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mp1fj8ed-73wp6j1ut</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8ed-73wp6j1ut</odePageId>
+      <odeBlockId>block-1778241245077-bukovxqi6</odeBlockId>
+      <blockName>Entreno inteligente: aprendemos a controlar nuestro esfuerzo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8ed-73wp6j1ut</odePageId>
+          <odeBlockId>block-1778241245077-bukovxqi6</odeBlockId>
+          <odeIdeviceId>idevice-1778241245072-z2f9dw37j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Educación Física – 2º ESO</p>
+<p>Proyecto basado en el desarrollo de la resistencia y la autorregulación del esfuerzo físico mediante el uso progresivo de herramientas digitales sencillas.</p>
+<p><img src="{{context_path}}/content/resources/remazteredstudio-running-track-1201014_1920.jpg" width="1280" height="720" alt="Imagen obtenida de Pixabay. Licencia libre de uso" /></p>
+<p>Imagen obtenida de Pixabay. Licencia libre de uso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778241245072-z2f9dw37j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Educación Física – 2º ESO</p>\n<p>Proyecto basado en el desarrollo de la resistencia y la autorregulación del esfuerzo físico mediante el uso progresivo de herramientas digitales sencillas.</p>\n<p><img src=\"{{context_path}}/content/resources/remazteredstudio-running-track-1201014_1920.jpg\" width=\"1280\" height=\"720\" alt=\"Imagen obtenida de Pixabay. Licencia libre de uso\" /></p>\n<p>Imagen obtenida de Pixabay. Licencia libre de uso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8ej-9d26doji9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8ej-9d26doji9</odePageId>
+      <odeBlockId>block-1778240996366-2758l405p</odeBlockId>
+      <blockName>Entreno inteligente: aprendemos a controlar nuestro esfuerzo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8ej-9d26doji9</odePageId>
+          <odeBlockId>block-1778240996366-2758l405p</odeBlockId>
+          <odeIdeviceId>idevice-1778240996363-rwr8qjkes</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>“Entreno inteligente: aprendemos a controlar nuestro esfuerzo” es una Situación de Aprendizaje centrada en el desarrollo de la resistencia física y la capacidad de autorregular la intensidad del esfuerzo durante la práctica de actividad física.</p>
+<p>A través de diferentes actividades prácticas, el alumnado aprenderá a identificar y controlar su nivel de esfuerzo utilizando indicadores sencillos como la percepción subjetiva del esfuerzo y, de forma progresiva, la frecuencia cardiaca.</p>
+<p>El proyecto combina el trabajo motriz con el uso funcional y guiado de herramientas digitales sencillas destinadas al registro y análisis básico de datos relacionados con el entrenamiento. La incorporación de la tecnología se realizará de forma progresiva para garantizar que el alumnado comprenda primero los aspectos fundamentales de la actividad física antes de utilizar recursos digitales.</p>
+<p><strong>Tarea 2.1</strong> <a href="https://docs.google.com/document/d/1BKxmP8WVr5TS1ujqtSRYCAJTNgwVhG60mF5OyF9wKW0/edit?usp=sharing" title="">https://docs.google.com/document/d/1BKxmP8WVr5TS1ujqtSRYCAJTNgwVhG60mF5OyF9wKW0/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778240996363-rwr8qjkes","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>“Entreno inteligente: aprendemos a controlar nuestro esfuerzo” es una Situación de Aprendizaje centrada en el desarrollo de la resistencia física y la capacidad de autorregular la intensidad del esfuerzo durante la práctica de actividad física.</p>\n<p>A través de diferentes actividades prácticas, el alumnado aprenderá a identificar y controlar su nivel de esfuerzo utilizando indicadores sencillos como la percepción subjetiva del esfuerzo y, de forma progresiva, la frecuencia cardiaca.</p>\n<p>El proyecto combina el trabajo motriz con el uso funcional y guiado de herramientas digitales sencillas destinadas al registro y análisis básico de datos relacionados con el entrenamiento. La incorporación de la tecnología se realizará de forma progresiva para garantizar que el alumnado comprenda primero los aspectos fundamentales de la actividad física antes de utilizar recursos digitales.</p>\n<p><strong>Tarea 2.1</strong> <a href=\"https://docs.google.com/document/d/1BKxmP8WVr5TS1ujqtSRYCAJTNgwVhG60mF5OyF9wKW0/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1BKxmP8WVr5TS1ujqtSRYCAJTNgwVhG60mF5OyF9wKW0/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8el-xhse9k32z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Protección de datos y ciudadanía digital</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8el-xhse9k32z</odePageId>
+      <odeBlockId>block-1778242003235-h7yihyyw3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8el-xhse9k32z</odePageId>
+          <odeBlockId>block-1778242003235-h7yihyyw3</odeBlockId>
+          <odeIdeviceId>idevice-1778242003232-7isevpbiy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante este proyecto utilizaremos herramientas digitales de forma responsable y segura.</p>
+<p>Para ello:</p>
+<p>- No compartiremos datos personales.<br />- Utilizaremos las herramientas digitales únicamente con finalidad educativa.<br />- Respetaremos las normas de convivencia digital.<br />- Mantendremos una actitud responsable en internet.<br />- Pediremos ayuda en caso de duda o problema técnico.<br />- La tecnología debe utilizarse como una herramienta de aprendizaje y colaboración.</p>
+<p>Tarea 2.3 <a href="https://canva.link/c6vfv3kmkmmcgbd" title="">https://canva.link/c6vfv3kmkmmcgbd</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778242003232-7isevpbiy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante este proyecto utilizaremos herramientas digitales de forma responsable y segura.</p>\n<p>Para ello:</p>\n<p>- No compartiremos datos personales.<br />- Utilizaremos las herramientas digitales únicamente con finalidad educativa.<br />- Respetaremos las normas de convivencia digital.<br />- Mantendremos una actitud responsable en internet.<br />- Pediremos ayuda en caso de duda o problema técnico.<br />- La tecnología debe utilizarse como una herramienta de aprendizaje y colaboración.</p>\n<p>Tarea 2.3 <a href=\"https://canva.link/c6vfv3kmkmmcgbd\" title=\"\">https://canva.link/c6vfv3kmkmmcgbd</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8em-f6mno8ysz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. ¿Qué vamos a aprender?</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8em-f6mno8ysz</odePageId>
+      <odeBlockId>block-1778241898222-gdvhbu7w4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8em-f6mno8ysz</odePageId>
+          <odeBlockId>block-1778241898222-gdvhbu7w4</odeBlockId>
+          <odeIdeviceId>idevice-1778241898219-3zhz4apg4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué vamos a aprender?</strong><br />Durante este proyecto aprenderás a:</p>
+<p>Controlar la intensidad del esfuerzo físico.<br />Mejorar tu resistencia.<br />Registrar datos relacionados con la actividad física.<br />Interpretar información básica sobre el entrenamiento.<br />Utilizar herramientas digitales sencillas.<br />Trabajar en equipo de forma cooperativa.<br />Reflexionar sobre tu propio aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778241898219-3zhz4apg4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué vamos a aprender?</strong><br />Durante este proyecto aprenderás a:</p>\n<p>Controlar la intensidad del esfuerzo físico.<br />Mejorar tu resistencia.<br />Registrar datos relacionados con la actividad física.<br />Interpretar información básica sobre el entrenamiento.<br />Utilizar herramientas digitales sencillas.<br />Trabajar en equipo de forma cooperativa.<br />Reflexionar sobre tu propio aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8en-zjmgyp2dn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Producto final</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8en-zjmgyp2dn</odePageId>
+      <odeBlockId>block-1778241957504-hhrxf11g4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8en-zjmgyp2dn</odePageId>
+          <odeBlockId>block-1778241957504-hhrxf11g4</odeBlockId>
+          <odeIdeviceId>idevice-1778241957502-97ipdd17b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al finalizar el proyecto elaborarás:</p>
+<p>- Un registro de tu actividad física.<br />- Un análisis básico de los datos recogidos.<br />- Una reflexión sobre tu capacidad para controlar el esfuerzo físico.<br />- El trabajo podrá realizarse utilizando herramientas digitales sencillas o registros en papel.</p>
+<p>4.1<a href="https://educacionadistancia.juntadeandalucia.es/profesorado/mod/forum/discuss.php?d=1809960" title="">https://educacionadistancia.juntadeandalucia.es/profesorado/mod/forum/discuss.php?d=1809960</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778241957502-97ipdd17b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al finalizar el proyecto elaborarás:</p>\n<p>- Un registro de tu actividad física.<br />- Un análisis básico de los datos recogidos.<br />- Una reflexión sobre tu capacidad para controlar el esfuerzo físico.<br />- El trabajo podrá realizarse utilizando herramientas digitales sencillas o registros en papel.</p>\n<p>4.1<a href=\"https://educacionadistancia.juntadeandalucia.es/profesorado/mod/forum/discuss.php?d=1809960\" title=\"\">https://educacionadistancia.juntadeandalucia.es/profesorado/mod/forum/discuss.php?d=1809960</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8eo-6a5e1paye</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Curación de contenidos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Herramientas digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8eo-6a5e1paye</odePageId>
+      <odeBlockId>block-1778242183587-9p0cja4tq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8eo-6a5e1paye</odePageId>
+          <odeBlockId>block-1778242183587-9p0cja4tq</odeBlockId>
+          <odeIdeviceId>idevice-1778242183582-8yyvmqc3x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el proyecto utilizaremos herramientas digitales sencillas para registrar y organizar información relacionada con la actividad física.</p>
+<p><strong> Herramientas para el alumnado</strong><br />- Registro de actividad física.<br />- Formularios sencillos.<br />- Hojas de cálculo básicas.</p>
+<p><strong>Herramientas para el profesorado</strong><br />- Organización y seguimiento de tareas.<br />- Registro de observaciones.<br />- Gestión de actividades y evaluación.</p>
+<p>Los enlaces de las dos herramientas son:</p>
+<p>- Enlace de padlet:</p>
+<p><a href="https://padlet.com/eescmar268/entreno-inteligente-sro28m6zy19p7alk" title="">https://padlet.com/eescmar268/entreno-inteligente-sro28m6zy19p7alk</a></p>
+<p>- Enlace de symbaloo: </p>
+<p><a href="https://www.symbaloo.com/mix/herramientas-digitales-ef" title="">https://www.symbaloo.com/mix/herramientas-digitales-ef</a></p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778242183582-8yyvmqc3x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el proyecto utilizaremos herramientas digitales sencillas para registrar y organizar información relacionada con la actividad física.</p>\n<p><strong> Herramientas para el alumnado</strong><br />- Registro de actividad física.<br />- Formularios sencillos.<br />- Hojas de cálculo básicas.</p>\n<p><strong>Herramientas para el profesorado</strong><br />- Organización y seguimiento de tareas.<br />- Registro de observaciones.<br />- Gestión de actividades y evaluación.</p>\n<p>Los enlaces de las dos herramientas son:</p>\n<p>- Enlace de padlet:</p>\n<p><a href=\"https://padlet.com/eescmar268/entreno-inteligente-sro28m6zy19p7alk\" title=\"\">https://padlet.com/eescmar268/entreno-inteligente-sro28m6zy19p7alk</a></p>\n<p>- Enlace de symbaloo: </p>\n<p><a href=\"https://www.symbaloo.com/mix/herramientas-digitales-ef\" title=\"\">https://www.symbaloo.com/mix/herramientas-digitales-ef</a></p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8eo-w1ah15pvh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Línea temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Temporalización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8eo-w1ah15pvh</odePageId>
+      <odeBlockId>block-1778434777549-kdxy29uz1</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8eo-w1ah15pvh</odePageId>
+          <odeBlockId>block-1778434777549-kdxy29uz1</odeBlockId>
+          <odeIdeviceId>idevice-1778434777547-707qraiv7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación, se presenta la organización temporal de las diferentes sesiones y actividades que forman parte del proyecto “Entreno inteligente: aprendemos a controlar nuestro esfuerzo”.</p>
+<p>La secuencia de trabajo ha sido diseñada de forma progresiva para favorecer una adecuada comprensión de los contenidos y facilitar la incorporación gradual de herramientas digitales sencillas relacionadas con el registro y análisis de datos.</p>
+<p>En una primera fase, el alumnado trabajará principalmente aspectos prácticos relacionados con el control de la intensidad del esfuerzo y la resistencia física. Posteriormente, se introducirán recursos digitales básicos que permitirán registrar información y reflexionar sobre el propio aprendizaje.</p>
+<p>Esta organización temporal busca garantizar un aprendizaje significativo, equilibrando el trabajo motriz, la autonomía personal, el aprendizaje cooperativo y el desarrollo de la competencia digital.</p>
+<p>Tarea 7.1 <a href="https://canva.link/x5dxvg57xcqpcef" title="">https://canva.link/x5dxvg57xcqpcef</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778434777547-707qraiv7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación, se presenta la organización temporal de las diferentes sesiones y actividades que forman parte del proyecto “Entreno inteligente: aprendemos a controlar nuestro esfuerzo”.</p>\n<p>La secuencia de trabajo ha sido diseñada de forma progresiva para favorecer una adecuada comprensión de los contenidos y facilitar la incorporación gradual de herramientas digitales sencillas relacionadas con el registro y análisis de datos.</p>\n<p>En una primera fase, el alumnado trabajará principalmente aspectos prácticos relacionados con el control de la intensidad del esfuerzo y la resistencia física. Posteriormente, se introducirán recursos digitales básicos que permitirán registrar información y reflexionar sobre el propio aprendizaje.</p>\n<p>Esta organización temporal busca garantizar un aprendizaje significativo, equilibrando el trabajo motriz, la autonomía personal, el aprendizaje cooperativo y el desarrollo de la competencia digital.</p>\n<p>Tarea 7.1 <a href=\"https://canva.link/x5dxvg57xcqpcef\" title=\"\">https://canva.link/x5dxvg57xcqpcef</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8ep-guvpfr40a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8ep-guvpfr40a</odePageId>
+      <odeBlockId>block-1778434979024-tdk2pyjme</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8ep-guvpfr40a</odePageId>
+          <odeBlockId>block-1778434979024-tdk2pyjme</odeBlockId>
+          <odeIdeviceId>idevice-1778434979022-rwpvjnft7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación del proyecto se plantea como un proceso continuo, formativo y orientado a la mejora del aprendizaje del alumnado. Para ello, se utilizarán diferentes instrumentos de evaluación que permitirán recoger información sobre el desarrollo de las actividades, el progreso individual y el producto final elaborado por el alumnado.</p>
+<p>La combinación de distintos instrumentos facilita una evaluación más completa y objetiva, permitiendo valorar tanto el proceso como el resultado del aprendizaje, además de ofrecer retroalimentación y propuestas de mejora adaptadas a las necesidades del alumnado.</p>
+<p>Tarea 6.1 <a href="https://docs.google.com/document/d/195hF6fmU6-qHAuepKVCsbF-7P_ZJ2Sp05fCGixTaFOI/edit?usp=sharing" title="">https://docs.google.com/document/d/195hF6fmU6-qHAuepKVCsbF-7P_ZJ2Sp05fCGixTaFOI/edit?usp=sharing</a></p>
+<p>En este enlace se muestran los instrumentos utilizados en el proyecto, que son una rúbrica analítica , una diana de autoevaluación y una lista de cotejo (tarea 8.1): </p>
+<p><a href="https://docs.google.com/document/d/1BJFWAA7uNO5gvztEIQDGoW5IfaKhaOOTTAWKF_ETBKc/edit?usp=sharing" title="">https://docs.google.com/document/d/1BJFWAA7uNO5gvztEIQDGoW5IfaKhaOOTTAWKF_ETBKc/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778434979022-rwpvjnft7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación del proyecto se plantea como un proceso continuo, formativo y orientado a la mejora del aprendizaje del alumnado. Para ello, se utilizarán diferentes instrumentos de evaluación que permitirán recoger información sobre el desarrollo de las actividades, el progreso individual y el producto final elaborado por el alumnado.</p>\n<p>La combinación de distintos instrumentos facilita una evaluación más completa y objetiva, permitiendo valorar tanto el proceso como el resultado del aprendizaje, además de ofrecer retroalimentación y propuestas de mejora adaptadas a las necesidades del alumnado.</p>\n<p>Tarea 6.1 <a href=\"https://docs.google.com/document/d/195hF6fmU6-qHAuepKVCsbF-7P_ZJ2Sp05fCGixTaFOI/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/195hF6fmU6-qHAuepKVCsbF-7P_ZJ2Sp05fCGixTaFOI/edit?usp=sharing</a></p>\n<p>En este enlace se muestran los instrumentos utilizados en el proyecto, que son una rúbrica analítica , una diana de autoevaluación y una lista de cotejo (tarea 8.1): </p>\n<p><a href=\"https://docs.google.com/document/d/1BJFWAA7uNO5gvztEIQDGoW5IfaKhaOOTTAWKF_ETBKc/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1BJFWAA7uNO5gvztEIQDGoW5IfaKhaOOTTAWKF_ETBKc/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8eq-3zhgubcwg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8eq-3zhgubcwg</odePageId>
+      <odeBlockId>block-1778435495147-aqi2g4d7m</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8eq-3zhgubcwg</odePageId>
+          <odeBlockId>block-1778435495147-aqi2g4d7m</odeBlockId>
+          <odeIdeviceId>idevice-1778435495139-hsxunlse4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto “Entreno inteligente: aprendemos a controlar nuestro esfuerzo”, dirigido al alumnado de 2º de ESO en la materia de Educación Física, tiene como objetivo que los estudiantes aprendan a regular la intensidad del esfuerzo físico a través de un plan básico de entrenamiento de resistencia. A lo largo de 6–8 sesiones, el alumnado comenzará trabajando sin apoyo tecnológico para comprender mejor sus sensaciones corporales y, progresivamente, incorporará herramientas digitales sencillas para registrar y analizar su actividad física. El resultado final será un registro de entrenamiento acompañado de una breve reflexión personal sobre su evolución y capacidad de autorregulación del esfuerzo.</p>
+<p>En la siguiente tabla se recogen las principales actividades del proyecto junto con los criterios de evaluación y las competencias clave que se trabajan en cada una de ellas.</p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.2946%;">🏃 Actividad</td>
+<td style="width: 33.2946%;">🎯 Criterios de evaluación</td>
+<td style="width: 33.298%;">💡 Competencias clave</td>
+</tr>
+<tr>
+<td style="width: 33.2946%;">Realización de ejercicios de resistencia controlando el esfuerzo</td>
+<td style="width: 33.2946%;">Participa activamente en las tareas físicas y regula la intensidad del esfuerzo</td>
+<td style="width: 33.298%;">CPSAA (Personal, social y aprender a aprender), STEM</td>
+</tr>
+<tr>
+<td style="width: 33.2946%;">Registro del esfuerzo percibido y frecuencia de ejercicio</td>
+<td style="width: 33.2946%;">Registra datos básicos de la actividad física de forma guiada</td>
+<td style="width: 33.298%;">CD (Competencia digital), STEM</td>
+</tr>
+<tr>
+<td style="width: 33.2946%;">Diseño básico de un plan de entrenamiento en grupo</td>
+<td style="width: 33.2946%;">Colabora en la planificación y organización del entrenamiento</td>
+<td style="width: 33.298%;">CPSAA, CC (Ciudadana)</td>
+</tr>
+<tr>
+<td style="width: 33.2946%;">Uso de herramientas digitales sencillas para registrar datos</td>
+<td style="width: 33.2946%;">Uso de herramientas digitales sencillas para registrar datos</td>
+<td style="width: 33.298%;">CD</td>
+</tr>
+<tr>
+<td style="width: 33.2946%;">Análisis sencillo de la evolución del esfuerzo</td>
+<td style="width: 33.2946%;">Interpreta de forma básica los datos recogidos</td>
+<td style="width: 33.298%;">STEM, CD</td>
+</tr>
+<tr>
+<td style="width: 33.2946%;">Reflexión final sobre el control del esfuerzo</td>
+<td style="width: 33.2946%;">Expresa de forma clara su aprendizaje y evolución personal</td>
+<td style="width: 33.298%;">CCL (Comunicación lingüística), CPSAA</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778435495139-hsxunlse4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto “Entreno inteligente: aprendemos a controlar nuestro esfuerzo”, dirigido al alumnado de 2º de ESO en la materia de Educación Física, tiene como objetivo que los estudiantes aprendan a regular la intensidad del esfuerzo físico a través de un plan básico de entrenamiento de resistencia. A lo largo de 6–8 sesiones, el alumnado comenzará trabajando sin apoyo tecnológico para comprender mejor sus sensaciones corporales y, progresivamente, incorporará herramientas digitales sencillas para registrar y analizar su actividad física. El resultado final será un registro de entrenamiento acompañado de una breve reflexión personal sobre su evolución y capacidad de autorregulación del esfuerzo.</p>\n<p>En la siguiente tabla se recogen las principales actividades del proyecto junto con los criterios de evaluación y las competencias clave que se trabajan en cada una de ellas.</p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.2946%;\">🏃 Actividad</td>\n<td style=\"width: 33.2946%;\">🎯 Criterios de evaluación</td>\n<td style=\"width: 33.298%;\">💡 Competencias clave</td>\n</tr>\n<tr>\n<td style=\"width: 33.2946%;\">Realización de ejercicios de resistencia controlando el esfuerzo</td>\n<td style=\"width: 33.2946%;\">Participa activamente en las tareas físicas y regula la intensidad del esfuerzo</td>\n<td style=\"width: 33.298%;\">CPSAA (Personal, social y aprender a aprender), STEM</td>\n</tr>\n<tr>\n<td style=\"width: 33.2946%;\">Registro del esfuerzo percibido y frecuencia de ejercicio</td>\n<td style=\"width: 33.2946%;\">Registra datos básicos de la actividad física de forma guiada</td>\n<td style=\"width: 33.298%;\">CD (Competencia digital), STEM</td>\n</tr>\n<tr>\n<td style=\"width: 33.2946%;\">Diseño básico de un plan de entrenamiento en grupo</td>\n<td style=\"width: 33.2946%;\">Colabora en la planificación y organización del entrenamiento</td>\n<td style=\"width: 33.298%;\">CPSAA, CC (Ciudadana)</td>\n</tr>\n<tr>\n<td style=\"width: 33.2946%;\">Uso de herramientas digitales sencillas para registrar datos</td>\n<td style=\"width: 33.2946%;\">Uso de herramientas digitales sencillas para registrar datos</td>\n<td style=\"width: 33.298%;\">CD</td>\n</tr>\n<tr>\n<td style=\"width: 33.2946%;\">Análisis sencillo de la evolución del esfuerzo</td>\n<td style=\"width: 33.2946%;\">Interpreta de forma básica los datos recogidos</td>\n<td style=\"width: 33.298%;\">STEM, CD</td>\n</tr>\n<tr>\n<td style=\"width: 33.2946%;\">Reflexión final sobre el control del esfuerzo</td>\n<td style=\"width: 33.2946%;\">Expresa de forma clara su aprendizaje y evolución personal</td>\n<td style=\"width: 33.298%;\">CCL (Comunicación lingüística), CPSAA</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp1fj8er-zdb5x6j31</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>12. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>9. Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp1fj8er-zdb5x6j31</odePageId>
+      <odeBlockId>block-1778436348691-ym2292dm7</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp1fj8er-zdb5x6j31</odePageId>
+          <odeBlockId>block-1778436348691-ym2292dm7</odeBlockId>
+          <odeIdeviceId>idevice-1778436348689-pii9vcknn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría: </strong>Elena Escobar Marín</p>
+<p><strong>Descripción:  </strong>Proyecto “Entreno inteligente: aprendemos a controlar nuestro esfuerzo”. Trabajo de resistencia y autorregulación del esfuerzo físico con apoyo progresivo de herramientas digitales.</p>
+<p><strong>Licencia de uso: </strong><br />Creative Commons CC BY-NC-SA (uso educativo, no comercial, con reconocimiento de autoría y misma licencia).</p>
+<p><strong>Recursos utilizados: </strong>eXeLearning, Moodle y herramientas digitales de curación de contenidos y diseño como: Canva, Padlet, Symbaloo y Google docs.</p>
+<p><strong title="">Decarga del archivo editable: </strong></p>
+<p><a href="{{context_path}}/content/resources/entreno-inteligente-aprendemos-a-controlar-nuestro (2).elpx" title="">Descargar archivo editable elp.</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778436348689-pii9vcknn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría: </strong>Elena Escobar Marín</p>\n<p><strong>Descripción:  </strong>Proyecto “Entreno inteligente: aprendemos a controlar nuestro esfuerzo”. Trabajo de resistencia y autorregulación del esfuerzo físico con apoyo progresivo de herramientas digitales.</p>\n<p><strong>Licencia de uso: </strong><br />Creative Commons CC BY-NC-SA (uso educativo, no comercial, con reconocimiento de autoría y misma licencia).</p>\n<p><strong>Recursos utilizados: </strong>eXeLearning, Moodle y herramientas digitales de curación de contenidos y diseño como: Canva, Padlet, Symbaloo y Google docs.</p>\n<p><strong title=\"\">Decarga del archivo editable: </strong></p>\n<p><a href=\"{{context_path}}/content/resources/entreno-inteligente-aprendemos-a-controlar-nuestro (2).elpx\" title=\"\">Descargar archivo editable elp.</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
